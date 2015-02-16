@@ -12,7 +12,7 @@ If you want to use the un-minified version of gyronorm.js, you need to add FullT
     <script src="<path_to_js_files>/gyronorm.js"></script>
 
 ### Instantiating and initialising
-In versions 1.x you had to provide a `ready()` function as a part of the arguments. That function was called when GyroNorm object was ready.
+Versions 1.x: you had to provide a `ready()` function as a part of the arguments. That function was called when GyroNorm object was ready.
 
     var args = {ready:ongnReady};
     var gn = new GyroNorm(args);
@@ -22,9 +22,11 @@ In versions 1.x you had to provide a `ready()` function as a part of the argumen
 
     }
 
-With versions 2.x you do not have the `ready()` function. This logic is handled in a promise. Here is the new way of doing it.
+Versions 2.x: You do not have the `ready()` function. This logic is handled in a promise. Here is the new way of doing it.
 
     var gn = new GyroNorm();
     gn.init(args).then(function(){
+
         // do something here
+
     });
