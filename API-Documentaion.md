@@ -1,11 +1,11 @@
-####GyroNorm()
+###GyroNorm()
 Constructor function. Instantiate a new gyronorm instance.
 
 #####Syntax
 
 	var gn = new GyroNorm();
 
-####init()
+###init()
 Returns a promise object that resolves when gyronorm is ready. (Attempt to add events to Window object is complete). If extra arguments are provided overwrites the default options (see above).
 
 Make sure to call all other function after this promise resolves.
@@ -18,7 +18,7 @@ Make sure to call all other function after this promise resolves.
 
 args - object (optional) - Passes the values to overwrite the default option values. See above for usage. 
 
-####start()
+###start()
 
 Starts returning values via the callback function. The callback function is called every many milliseconds defined by the <em>frequency</em> option. See above on how to set the <em>frequency</em>. The default frequency is 50ms.
 
@@ -30,7 +30,7 @@ Starts returning values via the callback function. The callback function is call
 
 callback - function(data) - Function that returns values via the <em>data</em> object. The available values via <em>data</em> are listed above. 
 
-####isAvailable()
+###isAvailable()
 
 Tells the availability of device orientation or device motion values on the device+browser combination.
 
@@ -69,7 +69,7 @@ When called without a parameter returns availibility for all values.
 		*/
 	}
 
-####normalizeGravity()
+###normalizeGravity()
 
 Changes the value of the <em>gravityNormalized</em> option. Even when GyroNorm is running.
 
@@ -97,7 +97,7 @@ flag - boolean - <em>true</em> sets the option <em>gravityNormalized</em> on, <e
 
 	// At this point callback function returns native values gravity-related as provided by the device.		
 
-####setHeadDirection()
+###setHeadDirection()
 
 Must be called after the `start()` method. This can only be used if gyronorm is tracking game-based and not-screen-adjusted values.
 
@@ -125,7 +125,7 @@ It will return `true` if head direction is set successfully; `false` if not.
 
 	// At this point callback function starts to return do.alpha values relative to the position of the device when the above line is called
 
-####stop()
+###stop()
 
 Stops executing the callback function, that was started by the `start()` method. It does not remove the event listeners. If you want to remove the event listeners you should call `end()` method.
 
@@ -133,7 +133,7 @@ Stops executing the callback function, that was started by the `start()` method.
 
 	gn.stop();
 
-####end()
+###end()
 
 Stops executing the callback function, that was started by the `start()` method. Also removes the event listeners.
 
@@ -141,7 +141,7 @@ Stops executing the callback function, that was started by the `start()` method.
 
 	gn.end();
 
-####isRunning()
+###isRunning()
 
 Returns boolean value showing if the `gn` object is running. It starts running when `gn.start()` is called and returns values to the callback function. It stops when `gn.stop()` or `gn.end()` is called.
 
