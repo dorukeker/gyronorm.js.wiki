@@ -30,3 +30,16 @@ Versions 2.x: You do not have the `ready()` function. This logic is handled in a
         // do something here
 
     });
+
+### Options
+The options you can pass when initialising has changed.
+
+The following options are removed
+
+    directionAbsolute
+    ready
+
+The following options are added. You can check the [API Documentation](https://github.com/dorukeker/gyronorm.js/wiki/API-Documentaion) for the default values.
+
+    orientationBase
+    screenAdjusted
