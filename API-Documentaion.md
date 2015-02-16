@@ -1,12 +1,12 @@
 ###GyroNorm()
-Constructor function. Instantiate a new gyronorm instance.
+Constructor function. Instantiate a new GyroNorm instance.
 
 #####Syntax
 
 	var gn = new GyroNorm();
 
 ###init()
-Returns a promise object that resolves when gyronorm is ready. (Attempt to add events to Window object is complete). If extra arguments are provided overwrites the default options (see above).
+Returns a promise object that resolves when GyroNorm is ready. (Attempt to add events to Window object is complete). If extra arguments are provided overwrites the default options (see above).
 
 Make sure to call all other function after this promise resolves.
 
@@ -99,7 +99,7 @@ flag - boolean - <em>true</em> sets the option <em>gravityNormalized</em> on, <e
 
 ###setHeadDirection()
 
-Must be called after the `start()` method. This can only be used if gyronorm is tracking game-based and not-screen-adjusted values.
+Must be called after the `start()` method. This can only be used if GyroNorm is tracking game-based and not-screen-adjusted values.
 
 When called, the callback function starts returning the <em>do.alpha</em> value relative to the current head direction of the device.
 
