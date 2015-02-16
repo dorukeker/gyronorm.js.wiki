@@ -36,8 +36,8 @@ The options you can pass when initialising has changed.
 
 The following options are removed
 
-    directionAbsolute
-    ready
+    directionAbsolute (replaced by the new orientationBase)
+    ready (replaced with the promise logic described above)
 
 The following options are added. You can check the [API Documentation](https://github.com/dorukeker/gyronorm.js/wiki/API-Documentaion) for the default values.
 
