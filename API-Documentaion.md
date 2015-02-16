@@ -1,6 +1,9 @@
-###Methods
 ####GyroNorm()
-Instantiate a new gyronorm instance.
+Constructor function. Instantiate a new gyronorm instance.
+
+#####Syntax
+
+	var gn = new GyroNorm();
 
 ####init()
 Returns a promise object that resolves when gyronorm is ready. (Attempt to add events to Window object is complete). If extra arguments are provided overwrites the default options (see above).
