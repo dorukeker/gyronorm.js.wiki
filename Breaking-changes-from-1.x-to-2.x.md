@@ -60,4 +60,6 @@ The constructor function does not take any arguments anymore. You can pass those
     var gn = new GyroNorm();
     gn.init(args).then( ... );
 
+#####setHeadDirection()
+Now it returns a boolean value. `true` if it was successful to set the head direction; `false` if not.
  
