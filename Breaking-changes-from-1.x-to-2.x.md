@@ -43,3 +43,21 @@ The following options are added. You can check the [API Documentation](https://g
 
     orientationBase
     screenAdjusted
+
+### Methods
+
+Below method is no longer available
+
+##### giveAbsoluteDirection()
+The absolute direction is replaced by the `orientationBase`. The possibilities are game-based or world-based. For now you cannot change this after object is initialised.
+
+Below methods have changed
+
+##### GyroNorm()
+The constructor function does not take any arguments anymore. You can pass those arguments in the new `init()` function. Here is an example:
+
+    var args = { ... };
+    var gn = new GyroNorm();
+    gn.init(args).then( ... );
+
+ 
