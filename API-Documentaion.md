@@ -16,11 +16,11 @@ Make sure to call all other function after this promise resolves.
 
 #####Parameters
 
-args - object (optional) - Passes the values to overwrite the default option values. See [README.md](https://github.com/dorukeker/gyronorm.js) for usage. 
+args - object (optional) - Passes the values to overwrite the default option values. See [README](https://github.com/dorukeker/gyronorm.js) for usage. 
 
 ###start()
 
-Starts returning values via the callback function. The callback function is called every many milliseconds defined by the <em>frequency</em> option. See above on how to set the <em>frequency</em>. The default frequency is 50ms.
+Starts returning values via the callback function. The callback function is called every many milliseconds defined by the <em>frequency</em> option. See [README](https://github.com/dorukeker/gyronorm.js) on how to set the <em>frequency</em>. The default frequency is 50ms.
 
 #####Syntax
 
