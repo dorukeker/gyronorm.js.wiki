@@ -31,6 +31,8 @@ Versions 2.x: You do not have the `ready()` function. This logic is handled in a
 
     });
 
+Note that you can still provide arguments to the `init()` function to overwrite other options. See the [API Documentation](https://github.com/dorukeker/gyronorm.js/wiki/API-Documentaion) for details
+
 ### Options
 The options you can pass when initialising has changed.
 
