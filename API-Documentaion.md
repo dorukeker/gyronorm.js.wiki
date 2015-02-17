@@ -16,7 +16,7 @@ Make sure to call all other function after this promise resolves.
 
 #####Parameters
 
-args - object (optional) - Passes the values to overwrite the default option values. See above for usage. 
+args - object (optional) - Passes the values to overwrite the default option values. See [README.md](https://github.com/dorukeker/gyronorm.js) for usage. 
 
 ###start()
 
