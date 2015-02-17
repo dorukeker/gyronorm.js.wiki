@@ -95,7 +95,7 @@ flag - boolean - <em>true</em> sets the option <em>gravityNormalized</em> on, <e
 
 	gn.normalizeGravity(false);
 
-	// At this point callback function returns native values gravity-related as provided by the device.		
+	// At this point callback function returns native gravity-related values as provided by the device.		
 
 ###setHeadDirection()
 
