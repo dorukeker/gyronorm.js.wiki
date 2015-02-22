@@ -1,9 +1,9 @@
 ### How to add
 Versions 1.x was accessing the sensors data via the window object directly. Versions 2.x uses FullTilt project for this layer. So there are changes when adding gyronorm.js
 
-For production I suggest to add the minified version. It also contains the FullTilt and the polyfill for Promises.
+For production I suggest to add the minified complete version. It also contains the FullTilt and the polyfill for Promises.
 
-    <script src="<path_to_js_files>/gyronorm.min.js"></script>
+    <script src="<path_to_js_files>/gyronorm.complete.min.js"></script>
 
 If you want to use the un-minified version of gyronorm.js, you need to add FullTilt and polyfill for Promises manually.
 
@@ -52,7 +52,7 @@ The following options are added. You can check the [API Documentation](https://g
 The absolute direction is replaced by the `orientationBase`. The possibilities are game-based or world-based. For now you cannot change this after object is initialised.
 
 ##### Updated: GyroNorm()
-The constructor function does not take any arguments anymore. You can pass those arguments in the new `init()` function. Here is an example:
+The constructor function does not take any arguments anymore. You can pass those arguments in the new `init()` function.
 
     var args = { ... };
     var gn = new GyroNorm();
