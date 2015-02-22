@@ -44,7 +44,7 @@ Tells the availability of device orientation or device motion values on the devi
 
 #####Parameters
 
-valueType - string - optional - If passed, the method returns `true` or `false`, depending on the availablity of the specified value. Possible values are `gn.DEVICE_ORIENTATION`,`gn.ACCELERATION`,`gn.ACCELERATION_INCLUDING_GRAVITY` or `gn.ROTATION_RATE`
+valueType - string - optional - If passed, the method returns `true` or `false`, depending on the availablity of the specified value. Possible values are `GyroNorm.DEVICE_ORIENTATION`,`GyroNorm.ACCELERATION`,`GyroNorm.ACCELERATION_INCLUDING_GRAVITY` or `GyroNorm.ROTATION_RATE`
 
 When called without a parameter returns availibility for all values.
 
@@ -53,8 +53,8 @@ When called without a parameter returns availibility for all values.
 	var gn = new GyroNorm();
 	gn.init().then(ongnReady);
 	var ongnReady = function(){
-		var doAvailable = gn.isAvailable(gn.DEVICE_ORIENTATION);
-		// Parameter can also be gn.DEVICE_ORIENTATION, gn.ACCELERATION, gn.ACCELERATION_INCLUDING_GRAVITY or gn.ROTATION_RATE
+		var doAvailable = gn.isAvailable(GyroNorm.DEVICE_ORIENTATION);
+		// Parameter can also be GyroNorm.DEVICE_ORIENTATION, GyroNorm.ACCELERATION, GyroNorm.ACCELERATION_INCLUDING_GRAVITY or GyroNorm.ROTATION_RATE
 		// This example returns true if deviceorientation is available. Returns false if not.
 		
 		var gnAvailable = gn.isAvailable();
