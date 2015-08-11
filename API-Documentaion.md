@@ -70,7 +70,7 @@ When called without a parameter returns availibility for all values.
 	}
 
 #####IMPORTANT:
-If a certain set of sensor values (e.g. DeviceOrientation) is not supported by the device, the first `gn.init(...)` promise will catch this and you can handle it at that point.
+If a certain set of sensor values (e.g. DeviceOrientation) is not supported by the device, the first `gn.init(...)` promise will catch this. You will receive an error message, for instance `DeviceOrientaion not supported`  and you can handle it at that point.
 
 But in some old devices, although the values seem to be supported they return `null`, or does not return at all. 
 So `gn.init()` resolves properly but the values are not as expected.
