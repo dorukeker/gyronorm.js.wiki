@@ -48,15 +48,6 @@ valueType - string - optional - If passed, the method returns `true` or `false`,
 
 When called without a parameter returns availibility for all values.
 
-IMPORTANT: If a certain set of sensor values (e.g. DeviceOrientation) is not supported by the device, the first `gn.init(...)` promise will catch this and you can handle it at that point.
-
-But in some old devices, although the values seem to be supported they return `null`, or does not return at all. 
-So `gn.init()` resolves properly but the values are not as expected.
-
-`isAvailable` function aims to checks these cases. The availability conditions are not documented in the standards. So the check I have implemented is from the learnings and self experience, and can be incomplete or buggy.
-
-I suggest you use this function only for debugging certain old devices.
-
 #####Example
 	
 	var gn = new GyroNorm();
@@ -77,6 +68,16 @@ I suggest you use this function only for debugging certain old devices.
 			}
 		*/
 	}
+
+#####IMPORTANT:
+If a certain set of sensor values (e.g. DeviceOrientation) is not supported by the device, the first `gn.init(...)` promise will catch this and you can handle it at that point.
+
+But in some old devices, although the values seem to be supported they return `null`, or does not return at all. 
+So `gn.init()` resolves properly but the values are not as expected.
+
+`isAvailable` function aims to checks these cases. The availability conditions are not documented in the standards. So the check I have implemented is from the learnings and self experience, and can be incomplete or buggy.
+
+I suggest you use this function only for debugging certain old devices.
 
 ###normalizeGravity()
 
