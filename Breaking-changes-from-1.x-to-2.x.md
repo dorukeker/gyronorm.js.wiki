@@ -7,7 +7,6 @@ For production I suggest to add the minified complete version. It also contains 
 
 If you want to use the un-minified version of gyronorm.js, you need to add FullTilt manually.
 
-    <script src="<path_to_js_files>/promise.min.js"></script>
     <script src="<path_to_js_files>/fulltilt.min.js"></script>
     <script src="<path_to_js_files>/gyronorm.js"></script>
 
